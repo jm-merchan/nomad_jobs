@@ -53,7 +53,7 @@ vault login -method=ldap username='ricardo'
 vault kv get kv/cgtest
 Key                              Value
 ---                              -----
-wrapping_token:                  s.5Sy20xsqnzXc13JosUk7p7su
+wrapping_token:                  <VAULT_TOKEN>
 wrapping_accessor:               SfKGXVXWuId9E1X67K9E8LhG
 wrapping_token_ttl:              24h
 wrapping_token_creation_time:    2019-09-18 10:58:46 +0000 UTC
@@ -79,5 +79,5 @@ Now unwrap the secret with the other user
 ```bash
 vault login -method=ldap username='ricardo'
 
-vault unwrap s.5Sy20xsqnzXc13JosUk7p7su
+vault unwrap <VAULT_TOKEN>
 ```
